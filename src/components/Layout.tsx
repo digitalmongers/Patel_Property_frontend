@@ -46,7 +46,7 @@ export default function Layout({ children }: LayoutProps) {
                 rel="noopener noreferrer"
                 className="hover:opacity-100 transition-opacity underline"
               >
-                caffeinie
+                caffeiniess
               </a>
             </p>
           </div>
