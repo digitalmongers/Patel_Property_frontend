@@ -74,7 +74,7 @@ export default function HomePage() {
               </div>
               <h3 className="text-xl font-bold mb-2">Personal Service</h3>
               <p className="text-muted-foreground">
-                Direct communication with property management for all your needs
+                Direct communication with property management for all your need
               </p>
             </div>
           </div>
