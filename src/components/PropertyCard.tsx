@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from '@tanstack/react-router';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ChevronLeft, ChevronRight, Bed, Bath, Building2 } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Bed, Bath, Building2, MessageCircle } from 'lucide-react';
 
 interface PropertyCardProps {
   address: string;
@@ -59,9 +59,8 @@ export default function PropertyCard({ address, units, bedrooms, bathrooms, desc
               {images.map((_, index) => (
                 <div
                   key={index}
-                  className={`h-2 w-2 rounded-full transition-colors ${
-                    index === currentImageIndex ? 'bg-white' : 'bg-white/50'
-                  }`}
+                  className={`h-2 w-2 rounded-full transition-colors ${index === currentImageIndex ? 'bg-white' : 'bg-white/50'
+                    }`}
                 />
               ))}
             </div>
@@ -88,9 +87,17 @@ export default function PropertyCard({ address, units, bedrooms, bathrooms, desc
           </div>
         </div>
       </CardContent>
-      <CardFooter>
-        <Button onClick={handleContactClick} className="w-full" size="lg">
-          Contact for Availability & Showings
+      <CardFooter className="flex gap-4">
+        <Button onClick={handleContactClick} className="flex-1" size="lg">
+          Contact for availibily and showing
+        </Button>
+        <Button
+          variant="outline"
+          size="lg"
+          onClick={() => window.location.href = `sms:2243868378?body=Hi, I'm interested in the ${address} property.`}
+        >
+          <MessageCircle className="mr-2 h-5 w-5" />
+          Chat
         </Button>
       </CardFooter>
     </Card>

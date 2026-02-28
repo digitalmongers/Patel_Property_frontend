@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Download, FileText, Mail, Phone } from 'lucide-react';
+import { Download, FileText, Mail, Phone, ClipboardEdit } from 'lucide-react';
 
 export default function ApplyPage() {
   useEffect(() => {
@@ -50,7 +50,7 @@ export default function ApplyPage() {
           <Card>
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <FileText className="h-5 w-5 text-primary" />
+                <Download className="h-5 w-5 text-primary" />
                 Step 1: Download
               </CardTitle>
             </CardHeader>
@@ -64,7 +64,7 @@ export default function ApplyPage() {
           <Card>
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <FileText className="h-5 w-5 text-primary" />
+                <ClipboardEdit className="h-5 w-5 text-primary" />
                 Step 2: Complete
               </CardTitle>
             </CardHeader>
@@ -93,7 +93,7 @@ export default function ApplyPage() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Phone className="h-5 w-5 text-primary" />
-                Step 3: Or Call Us
+                Step 4: Or Call Us
               </CardTitle>
             </CardHeader>
             <CardContent>

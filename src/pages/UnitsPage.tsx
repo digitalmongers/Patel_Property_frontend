@@ -1,5 +1,14 @@
 import { useEffect } from 'react';
 import PropertyCard from '../components/PropertyCard';
+import washroomImg from '@/assets/washroom.jpg';
+import homeImg from '@/assets/2_home.webp';
+import kitchenImg from '@/assets/kitchen.jpg';
+import img1677 from '@/assets/IMG_1677.jpg';
+import img1677_1 from '@/assets/IMG_1677 (1).jpg';
+import img1679 from '@/assets/IMG_1679.jpg';
+import img08b3 from '@/assets/08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg';
+import img1678_1 from '@/assets/IMG_1678 (1).jpg';
+import img1680 from '@/assets/IMG_1680.jpg';
 
 export default function UnitsPage() {
   useEffect(() => {
@@ -14,12 +23,12 @@ export default function UnitsPage() {
       bathrooms: 1.5,
       description: 'Spacious 2-bedroom units with 1.5 bathrooms. Modern amenities and convenient location near shopping and schools.',
       images: [
-        '/assets/e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp',
-        '/assets/IMG_1675.PNG',
-        '/assets/IMG_1676.PNG',
-        '/assets/IMG_1678.PNG',
-        '/assets/IMG_1677.jpg',
-        '/assets/08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg',
+        washroomImg,
+        homeImg,
+        kitchenImg,
+        img1677,
+        img1677_1,
+        img1679,
       ],
     },
     {
@@ -29,14 +38,14 @@ export default function UnitsPage() {
       bathrooms: 1,
       description: 'Comfortable 2-bedroom units with 1 bathroom. Well-maintained property in a quiet neighborhood with easy access to downtown.',
       images: [
-        '/assets/e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp',
-        '/assets/IMG_1675.PNG',
-        '/assets/IMG_1676.PNG',
-        '/assets/IMG_1678.PNG',
-        '/assets/IMG_1677.jpg',
-        '/assets/IMG_1680.PNG',
-        '/assets/08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg',
-        '/assets/IMG_1679.jpg',
+        washroomImg,
+        homeImg,
+        kitchenImg,
+        img1680,
+        img1677_1,
+        img1679,
+        img1678_1,
+        img08b3,
       ],
     },
   ];

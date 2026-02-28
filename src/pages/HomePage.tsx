@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useNavigate } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { Home, FileText, Phone } from 'lucide-react';
+import heroBanner from '@/assets/hero-banner.dim_1920x600.png';
 
 export default function HomePage() {
   const navigate = useNavigate();
@@ -17,7 +18,7 @@ export default function HomePage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: 'url(/assets/generated/hero-banner.dim_1920x600.png)',
+            backgroundImage: `url(${heroBanner})`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
@@ -30,16 +31,16 @@ export default function HomePage() {
             Local 2-Bedroom Rentals — Easy Applications & Personal Service.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" onClick={() => navigate({ to: '/units' })} className="text-lg px-8">
-              <Home className="mr-2 h-5 w-5" />
+            <Button size="lg" onClick={() => navigate({ to: '/units' })} className="text-md px-4 ">
+              <Home className="mr-5 " />
               View Units
             </Button>
-            <Button size="lg" variant="secondary" onClick={() => navigate({ to: '/apply' })} className="text-lg px-8">
-              <FileText className="mr-2 h-5 w-5" />
+            <Button size="lg" variant="secondary" onClick={() => navigate({ to: '/apply' })} className="text-md  px-4">
+              <FileText className="mr-5  h-5 w-5" />
               Download Application
             </Button>
-            <Button size="lg" variant="outline" onClick={() => navigate({ to: '/contact' })} className="text-lg px-8 bg-white/10 hover:bg-white/20 text-white border-white">
-              <Phone className="mr-2 h-5 w-5" />
+            <Button size="lg" variant="outline" onClick={() => navigate({ to: '/contact' })} className="text-md px-4 bg-white/10 hover:bg-white/20 text-white border-white">
+              <Phone className="mr-5 h-5 w-5" />
               Contact Us
             </Button>
           </div>
