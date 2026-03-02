@@ -44,10 +44,10 @@ export default function Layout({ children }: LayoutProps) {
         </div>
         {/* Fixed WhatsApp Button on Footer */}
         <a
-          href="https://wa.me/12243868378?text=Hi%2C%20I%20am%20interested%20in%20Patel%20Properties%20rentals"
+          href=""
           target="_blank"
           rel="noopener noreferrer"
-          className="absolute right-6 top-1 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 hover:shadow-xl transition-all duration-300 flex items-center justify-center group"
+          className="absolute right-6 top-16 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 hover:shadow-xl transition-all duration-300 flex items-center justify-center group"
           title="Chat on WhatsApp"
         >
           <span className="sr-only">WhatsApp</span>

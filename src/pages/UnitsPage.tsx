@@ -26,7 +26,7 @@ export default function UnitsPage() {
         washroomImg,
         homeImg,
         kitchenImg,
-        img1677,
+        img1678_1,
         img1677_1,
         img1679,
       ],
