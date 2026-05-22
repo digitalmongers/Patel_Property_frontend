@@ -8,7 +8,7 @@ export default function HomePage() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    document.title = 'Home - Patel Properties Rental Homes Dalton GA';
+    document.title = 'Home - UrbanEstate Rental Homes Dalton GA';
   }, []);
 
   return (
@@ -25,7 +25,7 @@ export default function HomePage() {
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center text-white">
           <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-            Patel Properties – Dalton, GA Rentals
+            UrbanEstate – Dalton, GA Rentals
           </h1>
           <p className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto drop-shadow-md">
             Local 2-Bedroom Rentals — Easy Applications & Personal Service.

@@ -20,7 +20,7 @@ export default function ContactPage() {
   });
 
   useEffect(() => {
-    document.title = 'Contact Us - Patel Properties Rental Homes Dalton GA';
+    document.title = 'Contact Us - UrbanEstate Rental Homes Dalton GA';
   }, []);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -59,10 +59,10 @@ export default function ContactPage() {
               </CardHeader>
               <CardContent>
                 <a
-                  href="tel:224-386-8378"
+                  href="tel:+91-9897-266-808"
                   className="text-lg font-medium text-primary hover:underline"
                 >
-                  224-386-8378
+                  +91-9897-266-808
                 </a>
                 <p className="text-sm text-muted-foreground mt-2">
                   Call us for immediate assistance
@@ -78,7 +78,7 @@ export default function ContactPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-lg font-medium">info@patelproperties.com</p>
+                <p className="text-lg font-medium">digitalmongers72@gmail.com</p>
                 <p className="text-sm text-muted-foreground mt-2">
                   We'll respond within 24 hours
                 </p>
@@ -93,7 +93,7 @@ export default function ContactPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="font-medium">526 Whitener Dr</p>
+                <p className="font-medium">123 Whitener Dr</p>
                 <p className="text-muted-foreground">Dalton, GA</p>
                 <p className="text-sm text-muted-foreground mt-2">
                   By appointment only
@@ -128,7 +128,7 @@ export default function ContactPage() {
                     <Input
                       id="phone"
                       type="tel"
-                      placeholder="(555) 123-4567"
+                      placeholder="(555) 123 - 4567"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       required
@@ -141,7 +141,7 @@ export default function ContactPage() {
                   <Input
                     id="email"
                     type="email"
-                    placeholder="your.email@example.com"
+                    placeholder="your email"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     required
@@ -158,11 +158,11 @@ export default function ContactPage() {
                       <SelectValue placeholder="Select a property" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="526 Whitener Dr, Dalton, GA">
-                        526 Whitener Dr, Dalton, GA
+                      <SelectItem value="123 Whitener Dr, Dalton, GA">
+                        123 Whitener Dr, Dalton, GA
                       </SelectItem>
-                      <SelectItem value="436 Whitener Dr, Dalton, GA">
-                        436 Whitener Dr, Dalton, GA
+                      <SelectItem value="123 Whitener Dr, Dalton, GA">
+                        123 Whitener Dr, Dalton, GA
                       </SelectItem>
                       <SelectItem value="general">General Inquiry</SelectItem>
                     </SelectContent>

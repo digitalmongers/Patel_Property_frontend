@@ -24,7 +24,7 @@ export default function Navigation() {
       <nav className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 font-bold text-xl text-primary hover:opacity-80 transition-opacity">
           <HomeIcon className="h-6 w-6" />
-          <span>Patel Properties</span>
+          <span>UrbanEstate</span>
         </Link>
 
         {/* Desktop Navigation */}

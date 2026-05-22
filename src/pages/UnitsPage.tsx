@@ -12,12 +12,12 @@ import img1680 from '@/assets/IMG_1680.jpg';
 
 export default function UnitsPage() {
   useEffect(() => {
-    document.title = 'Available Units - Patel Properties Rental Homes Dalton GA';
+    document.title = 'Available Units - UrbanEstate Rental Homes Dalton GA';
   }, []);
 
   const properties = [
     {
-      address: '526 Whitener Dr, Dalton, GA',
+      address: '123 Whitener Dr, Dalton, GA',
       units: 6,
       bedrooms: 2,
       bathrooms: 1.5,
@@ -32,7 +32,7 @@ export default function UnitsPage() {
       ],
     },
     {
-      address: '436 Whitener Dr, Dalton, GA',
+      address: '123 Whitener Dr, Dalton, GA',
       units: 6,
       bedrooms: 2,
       bathrooms: 1,

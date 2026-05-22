@@ -5,7 +5,7 @@ import { Download, FileText, Mail, Phone, ClipboardEdit } from 'lucide-react';
 
 export default function ApplyPage() {
   useEffect(() => {
-    document.title = 'Apply - Patel Properties Rental Homes Dalton GA';
+    document.title = 'Apply - UrbanEstate Rental Homes Dalton GA';
   }, []);
 
   const handleDownload = () => {
@@ -99,8 +99,8 @@ export default function ApplyPage() {
             <CardContent>
               <p className="text-muted-foreground">
                 Prefer to submit by phone? Call us at{' '}
-                <a href="tel:224-386-8378" className="text-primary font-medium hover:underline">
-                  224-386-8378
+                <a href="tel:+91-9897-266-808" className="text-primary font-medium hover:underline">
+                  +91-9897-266-808
                 </a>
               </p>
             </CardContent>

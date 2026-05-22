@@ -5,14 +5,14 @@ import { Home, Users, Award } from 'lucide-react';
 
 export default function AboutPage() {
   useEffect(() => {
-    document.title = 'About & FAQs - Patel Properties Rental Homes Dalton GA';
+    document.title = 'About & FAQs - UrbanEstate Rental Homes Dalton GA';
   }, []);
 
   return (
     <div className="min-h-[calc(100vh-4rem)] py-12">
       <div className="container mx-auto px-4 max-w-4xl">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">About Patel Properties</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">About UrbanEstate</h1>
           <p className="text-lg text-muted-foreground">
             Your trusted partner for quality rental homes in Dalton, GA
           </p>
@@ -23,7 +23,7 @@ export default function AboutPage() {
           <Card>
             <CardContent className="pt-6">
               <p className="text-lg leading-relaxed mb-6">
-                Patel Properties is a locally-owned and operated rental property management company serving the Dalton, Georgia community. We specialize in providing quality 2-bedroom rental homes with a focus on personal service and tenant satisfaction.
+                UrbanEstate is a locally-owned and operated rental property management company serving the Dalton, Georgia community. We specialize in providing quality 2-bedroom rental homes with a focus on personal service and tenant satisfaction.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 With multiple well-maintained properties on Whitener Drive, we offer convenient locations, modern amenities, and responsive management. Our commitment is to make the rental process as smooth and straightforward as possible, from application to move-in and throughout your tenancy.
@@ -65,7 +65,7 @@ export default function AboutPage() {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-muted-foreground leading-relaxed">
-                  Applying is easy! Simply visit our Apply page and download the rental application PDF. Complete all required fields, gather the necessary documentation (ID, proof of income, references), and submit your application either by email or by calling us at 224-386-8378. We'll review your application and contact you within 1-2 business days.
+                  Applying is easy! Simply visit our Apply page and download the rental application PDF. Complete all required fields, gather the necessary documentation (ID, proof of income, references), and submit your application either by email or by calling us at +91-9897-266-808. We'll review your application and contact you within 1-2 business days.
                 </p>
               </AccordionContent>
             </AccordionItem>
@@ -76,7 +76,7 @@ export default function AboutPage() {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-muted-foreground leading-relaxed">
-                  We pride ourselves on quick response times. For general inquiries, we typically respond within 24 hours. For rental applications, we aim to complete our review and get back to you within 1-2 business days. If you need urgent assistance, please call us directly at 224-386-8378.
+                  We pride ourselves on quick response times. For general inquiries, we typically respond within 24 hours. For rental applications, we aim to complete our review and get back to you within 1-2 business days. If you need urgent assistance, please call us directly at +91-9897-266-808.
                 </p>
               </AccordionContent>
             </AccordionItem>
@@ -87,7 +87,7 @@ export default function AboutPage() {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-muted-foreground leading-relaxed">
-                  To schedule a showing, you can either call us at 224-386-8378 or use the contact form on our Contact page. Let us know which property you're interested in and your preferred dates and times. We'll work with you to find a convenient time for a walk-through. Showings are typically available during business hours and by appointment only.
+                  To schedule a showing, you can either call us at +91-9897-266-808 or use the contact form on our Contact page. Let us know which property you're interested in and your preferred dates and times. We'll work with you to find a convenient time for a walk-through. Showings are typically available during business hours and by appointment only.
                 </p>
               </AccordionContent>
             </AccordionItem>
@@ -136,10 +136,10 @@ export default function AboutPage() {
             <p className="mb-4">We're here to help! Contact us anytime.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="tel:224-386-8378"
+                href="tel:+91-9897-266-808"
                 className="inline-flex items-center justify-center rounded-md bg-primary-foreground text-primary px-6 py-3 font-medium hover:opacity-90 transition-opacity"
               >
-                Call 224-386-8378
+                Call +91-9897-266-808
               </a>
               <a
                 href="/contact"
